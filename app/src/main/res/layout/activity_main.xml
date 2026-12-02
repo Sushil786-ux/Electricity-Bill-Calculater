@@ -1,0 +1,209 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F3F6FA"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="18dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Electricity Unit Tracker"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:textColor="#172554"
+            android:gravity="center"
+            android:padding="15dp" />
+
+        <!-- Previous Reading -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Previous Meter Reading"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#333333"
+            android:layout_marginTop="15dp" />
+
+        <EditText
+            android:id="@+id/etPreviousReading"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter Previous Reading"
+            android:inputType="numberDecimal"
+            android:padding="12dp"
+            android:background="#FFFFFF" />
+
+        <!-- Current Reading -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Current Meter Reading"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#333333"
+            android:layout_marginTop="12dp" />
+
+        <EditText
+            android:id="@+id/etCurrentReading"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter Current Reading"
+            android:inputType="numberDecimal"
+            android:padding="12dp"
+            android:background="#FFFFFF" />
+
+        <!-- Rate -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Electricity Rate (₹ Per Unit)"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#333333"
+            android:layout_marginTop="12dp" />
+
+        <EditText
+            android:id="@+id/etRate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter Rate Per Unit"
+            android:inputType="numberDecimal"
+            android:padding="12dp"
+            android:background="#FFFFFF" />
+
+        <!-- Fixed Charges -->
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Fixed Charges (₹)"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#333333"
+            android:layout_marginTop="12dp" />
+
+        <EditText
+            android:id="@+id/etFixedCharges"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:hint="Enter Fixed Charges"
+            android:inputType="numberDecimal"
+            android:text="0"
+            android:padding="12dp"
+            android:background="#FFFFFF" />
+
+        <!-- Calculate Button -->
+
+        <Button
+            android:id="@+id/btnCalculate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Calculate Electricity Bill"
+            android:layout_marginTop="20dp"
+            android:backgroundTint="#2563EB" />
+
+        <!-- Result Card -->
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="#FFFFFF"
+            android:padding="18dp"
+            android:elevation="3dp"
+            android:layout_marginTop="15dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Electricity Bill Summary"
+                android:textSize="19sp"
+                android:textStyle="bold"
+                android:textColor="#172554"
+                android:gravity="center" />
+
+            <TextView
+                android:id="@+id/tvUnits"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Units Consumed: 0"
+                android:textSize="17sp"
+                android:textColor="#333333"
+                android:padding="10dp" />
+
+            <TextView
+                android:id="@+id/tvEnergyCharges"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Energy Charges: ₹0"
+                android:textSize="16sp"
+                android:textColor="#333333"
+                android:padding="10dp" />
+
+            <TextView
+                android:id="@+id/tvFixedCharges"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Fixed Charges: ₹0"
+                android:textSize="16sp"
+                android:textColor="#333333"
+                android:padding="10dp" />
+
+            <TextView
+                android:id="@+id/tvTotalBill"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Total Bill: ₹0"
+                android:textSize="23sp"
+                android:textStyle="bold"
+                android:textColor="#15803D"
+                android:gravity="center"
+                android:padding="15dp" />
+
+        </LinearLayout>
+
+        <!-- Save Button -->
+
+        <Button
+            android:id="@+id/btnSave"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Save Bill History"
+            android:layout_marginTop="15dp"
+            android:backgroundTint="#16A34A" />
+
+        <!-- History -->
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Previous Bill History"
+            android:textSize="19sp"
+            android:textStyle="bold"
+            android:textColor="#172554"
+            android:layout_marginTop="25dp"
+            android:padding="8dp" />
+
+        <TextView
+            android:id="@+id/tvHistory"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="No Bill History Available"
+            android:textSize="15sp"
+            android:textColor="#333333"
+            android:background="#FFFFFF"
+            android:padding="15dp" />
+
+    </LinearLayout>
+
+</ScrollView>
